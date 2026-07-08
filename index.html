@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhanu Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+ 
+    
+<header>
+
+    <div class="logo">Bhanu's Hub</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<section class="hero" id="home">
+    <div class="wireframe"></div>
+
+<div class="hero-content">
+
+     <img src="assets/bhanu.jpg"
+     alt="profile" class="profile-img">
+
+<h1 class="ai-text">Hello, I'm <span>Bhanuprakash.SR</span></h1>
+
+<p id="typing"></p>
+
+
+<div class="button-group">
+
+
+<a href="#projects" class="btn">
+View Projects
+</a>
+
+<a href="assets/frontend Final.pdf" class="btn" download>
+Download Resume
+</a>
+</div>
+
+</div>
+
+
+
+</section>
+
+
+
+<section id="about">
+
+<h2 class="title ai-text">About Me</h2>
+
+<p class="about-text">
+
+I am Frontend Developer (Fresher) with hands-on experience in HTML, CSS, JavaScript, and React. Skilled in building responsive web applications, using Git/GitHub, and writing clean, maintainable code. Currently pursuing MCA with a strong foundation in frontend development and UI design.
+
+</p>
+
+</section>
+
+
+
+<section id="skills">
+    <h2 class="title">SKILLS</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-circle">
+            <img src="assets/HTML.jpeg" alt="HTML">
+            <span>HTML</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/css.jpeg" alt="CSS">
+            <span>CSS</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/js.jpeg" alt="JavaScript">
+            <span>JavaScript</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/react.jpeg" alt="React">
+            <span>React</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/node js.jpeg" alt="Node.js">
+            <span>Node.js</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/java.jpeg" alt="Java">
+            <span>Java</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/sql.jpeg" alt="SQL">
+            <span>SQL</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/github.jpeg" alt="GitHub">
+            <span>GitHub</span>
+        </div>
+
+        <div class="skill-circle">
+            <img src="assets/python.jpeg" alt="Python">
+            <span>Python</span>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section id="projects">
+
+<h2 class="title ai text">Projects</h2>
+
+<div class="project-container">
+
+<div class="card">
+
+<h3>E-commerrce Website(Full Stack)</h3>
+
+<p>
+Built a full stack e-commerce web application is an online platform that enables users to buy and sell products or services over the internet. <br><br>
+Deployed Link:
+<a href="https://bhanu-store.netlify.app" target="_blank">
+    https://bhanu-store.netlify.app
+</a>
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Job Listing Portal(Full Stack)</h3>
+
+<p>
+Built a full-stack job listing portal during a 3-month intership at Amdox Technologies,enabling employers to post job openings and candidates to search,filter,and apply for roles.<br><br>
+
+Repository Link:
+<a href ="https://github.com/.Bhanuprakash262/Job-listing-portal"target="_blank">
+    https://github.com/.Bhanuprakash262/Job-listing-portal
+</a>
+
+</p>
+
+</div>
+
+
+
+<div class="card ">
+
+
+<h3>BMI Calculator(frontend)</h3>
+
+
+<p>A BMI Calculator is an application used to calculate a person's Body Mass Index based on their height and weight.It helps determine whether a person is underweight,normal weight,overweight,or obese.<br><br>
+
+Deployed Link:
+<a href="https://bhanuprakash262.github.io/BMI-calculator/." target="_blank">
+    https://bhanuprakash262.github.io/BMI-calculator/.
+</a>
+
+</div>
+<div class="card">
+
+<h3>Student Management System</h3>
+
+<p>
+Student management system is a software application used to manage student imformation and academic activities efficiently.It helps store and organize details such as student records,attendence,marks,and course imformation.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="chat-icon" onclick="toggleChat()">
+    🤖
+</div>
+
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        AI Portfolio Assistant
+        <span onclick="toggleChat()">✖</span>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="bot">
+            👋 Hello! I'm Bhanu's AI Assistant.<br>
+            Ask me anything about my portfolio.
+        </div>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text"
+               id="userInput"
+               placeholder="Ask me anything..."
+               onkeypress="if(event.key==='Enter') chatBot()">
+
+        <button onclick="chatBot()">Send</button>
+    </div>
+</div>
+ 
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<p>Email: bhanuchandusr143@gmail.com</p>
+<p>GitHub: http://github.com/BhanuNayak143.git</p>
+<p>LinkedIn: http://linkedin.com/in/bhanunayak-143r</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Bhanu Nayak</p>
+
+</footer>
+
+<div id="particles-js"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="script.js"></script>
+
+
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
